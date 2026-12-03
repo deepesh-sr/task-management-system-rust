@@ -14,13 +14,13 @@ pub struct LoginRequest{
 
 #[derive(Serialize)]
 pub struct LoginChallengeResponse{
-    pub challenge_id : u32
+    pub challenge_id : Uuid
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize)] 
 pub struct ChallengeRequest{
-    pub challenge_id : u32, 
-    pub code : u32
+    pub challenge_id : Uuid, 
+    pub code : String
 }
 
 #[derive(Serialize)]
@@ -35,7 +35,7 @@ pub struct ChallengeResponse{
 pub struct CreateTaskRequest{
     pub id: Uuid,
     pub title: String,
-    pub description: String,
+    pub description:Option<String>,
     pub status: Status,
     pub priority: Priority,
 }
