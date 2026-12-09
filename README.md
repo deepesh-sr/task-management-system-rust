@@ -13,6 +13,8 @@ cargo add dotenvy
 
 cargo install sqlx-cli --no-default-features --features rustls,postgres
 
+cargo add argon2@0.6.0 --features rand_core
+
 
 diffrent levels of log 
 

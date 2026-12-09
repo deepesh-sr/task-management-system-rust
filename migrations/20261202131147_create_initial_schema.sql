@@ -43,3 +43,8 @@ CREATE TABLE login_challenges (
 
 CREATE INDEX login_challenges_user_id_idx
     ON login_challenges (user_id);
+
+
+ALTER TABLE public.users ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.tasks ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.login_challenges ENABLE ROW LEVEL SECURITY;
